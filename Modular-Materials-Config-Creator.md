@@ -1,5 +1,5 @@
 ## Download
-https://github.com/glowredman/mmcc
+https://github.com/glowredman/mmcc/releases
 
 ## Workflow
 1. Execute the jar file
